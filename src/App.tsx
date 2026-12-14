@@ -11,6 +11,7 @@ import Ia from './pages/Ia';
 import OfferPage from './pages/OfferPage';
 import About from './pages/About';
 import { MentionsLegales, Confidentialite } from './pages/Legal';
+import Sent from './pages/Sent';
 import NotFound from './pages/NotFound';
 
 /**
@@ -64,6 +65,7 @@ export default function App() {
               <OfferPage slug={slug} />
             </Route>
           ))}
+          <Route path="/demande-envoyee" component={Sent} />
           <Route path="/a-propos" component={About} />
           <Route path="/mentions-legales" component={MentionsLegales} />
           <Route path="/confidentialite" component={Confidentialite} />
@@ -88,5 +90,6 @@ export const routes = [
   '/contact',
   '/mentions-legales',
   '/confidentialite',
+  '/demande-envoyee',
   '/terrain',
 ];

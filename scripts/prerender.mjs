@@ -33,7 +33,7 @@ async function emit(route, file) {
   return head;
 }
 
-const SITEMAP_EXCLUDE = new Set(['/terrain']);
+const SITEMAP_EXCLUDE = new Set(['/terrain', '/demande-envoyee']);
 const indexable = [];
 
 for (const route of routes) {

@@ -1990,3 +1990,19 @@ a.fc-v:hover {
   color: var(--copper-deep);
   border-bottom: 1px solid currentColor;
 }
+.transition-checkline {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 0.875rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+.transition-checkline input {
+  margin-top: 3px;
+  accent-color: var(--copper);
+}
+.offer-from {
+  word-spacing: normal;
+  margin-right: 0.3em;
+}
