@@ -18,7 +18,7 @@ export default function Terrain() {
     <main className="world-ink terrain">
       <Seo
         title="Votre site professionnel"
-        description="Un site professionnel dès 1 490 €, conçu dans l’Yonne et sur la Côte d’Azur. Demandez votre devis en deux lignes."
+        description="Un site professionnel dès 1 000 €, payé une fois et à vous, conçu dans l’Yonne et sur la Côte d’Azur. Demandez votre devis en deux lignes."
         path="/terrain"
         noindex
       />
@@ -26,7 +26,7 @@ export default function Terrain() {
       <div className="wrap-tight terrain-in">
         <Wordmark />
 
-        <h1 className="t-h2 terrain-h">Votre site professionnel, à partir de 1 490 €.</h1>
+        <h1 className="t-h2 terrain-h">Votre site professionnel, à partir de 1 000 €.</h1>
 
         <p className="lede">
           On s’est vus. Voici la suite : vous laissez votre nom et votre activité, et vous

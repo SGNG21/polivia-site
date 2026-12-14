@@ -53,7 +53,8 @@ export function OrgSchema() {
     email: brand.email,
     description: brand.promise,
     founder: { '@type': 'Person', name: brand.founder },
-    priceRange: '390 € – 2 200 €',
+    priceRange: '70 € – 2 000 €+',
+    ...(brand.address ? { address: { '@type': 'PostalAddress', streetAddress: brand.address.street, postalCode: brand.address.postcode, addressLocality: brand.address.city, addressCountry: 'FR' } } : {}),
     ...(brand.phone ? { telephone: brand.phone } : {}),
     areaServed: brand.areas.map((a) => ({
       '@type': 'AdministrativeArea',

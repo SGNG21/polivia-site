@@ -6,10 +6,11 @@ const columns = [
   {
     head: 'Offres',
     items: [
-      { href: '/site-essentiel', label: 'Site Essentiel' },
+      { href: '/site-vitrine', label: 'Site vitrine' },
       { href: '/site-sur-mesure', label: 'Site sur mesure' },
       { href: '/abonnement', label: 'Abonnement' },
-      { href: '/audit-ia', label: 'Audit IA Express' },
+      { href: '/ia', label: 'IA en entreprise' },
+      { href: '/tarifs', label: 'Tous les tarifs' },
     ],
   },
   {
@@ -75,7 +76,7 @@ export default function Footer() {
 
       <div className="wrap footer-base small">
         <p>
-          © {new Date().getFullYear()} {brand.legalName} — {brand.founder}
+          © {new Date().getFullYear()} {brand.legalName} · SIRET {brand.siret}
         </p>
         <p className="footer-made">Site conçu et développé par POLIVIA.</p>
       </div>

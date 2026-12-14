@@ -101,7 +101,7 @@ Agence web et acquisition client fondée par ${brand.founder}, intervenant dans 
 ## Offres
 
 ${offers
-  .map((o) => `- [${o.name}](${origin}/${o.slug}) : ${o.price.from ? 'dès ' : ''}${price(o.price.amount)}${o.price.then ? ` puis ${o.price.then}` : ''}. ${o.body}`)
+  .map((o) => `- [${o.name}](${origin}/${o.slug}) : ${o.price.from ? 'dès ' : ''}${price(o.price.amount)}${o.price.suffix ?? ''}${o.price.then ? ` puis ${o.price.then}` : ''}. ${o.body}`)
   .join('\n')}
 - [${audit.name}](${origin}/audit-ia) : ${price(audit.price)}. ${audit.body}
 ${maintenance.map((m) => `- Maintenance ${m.name} : ${price(m.price)}/mois. ${m.body}`).join('\n')}
@@ -115,6 +115,9 @@ ${STAGES.map((st, i) => `${i + 1}. ${st.name} — ${st.claim}. Vous recevez : ${
 ## Pages
 
 - [Accueil](${origin}/) : offres, méthode, réalisations, suivi.
+- [Tarifs](${origin}/tarifs) : tous les prix, achat ou abonnement.
+- [Réalisations](${origin}/realisations) : sites livrés et en ligne.
+- [IA en entreprise](${origin}/ia) : audit et installation d'outils IA.
 - [Contact et devis](${origin}/contact) : demande de devis, réponse sous ${brand.responseTime}.
 
 ## Contact
@@ -124,7 +127,7 @@ ${STAGES.map((st, i) => `${i + 1}. ${st.name} — ${st.claim}. Vous recevez : ${
 
 ## Notes
 
-Aucune position dans les moteurs de recherche n'est garantie. Les tarifs ci-dessus sont des prix d'ancrage ; un devis précis suppose un échange.
+Aucune position dans les moteurs de recherche n'est garantie. Les tarifs ci-dessus sont des prix d'ancrage, nets (${brand.vatNote}) ; un devis précis suppose un échange. En achat, le site appartient au client.
 `,
   'utf8',
 );

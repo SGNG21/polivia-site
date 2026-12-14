@@ -1,3 +1,4 @@
+import { Link } from 'wouter';
 import { projects } from '../content/site';
 
 /**
@@ -20,7 +21,7 @@ export default function Work() {
         </div>
 
         <ul className="work-grid">
-          {projects.map((p, i) => (
+          {projects.filter((p) => p.shot).slice(0, 6).map((p, i) => (
             <li key={p.slug} className="work" data-reveal data-reveal-delay={(i % 3) * 100}>
               <div className="work-plate">
                 {p.shot ? (
@@ -46,6 +47,11 @@ export default function Work() {
           ))}
         </ul>
 
+        <div className="real-next">
+          <Link href="/realisations" className="btn btn-quiet">
+            Les {projects.length} réalisations
+          </Link>
+        </div>
       </div>
     </section>
   );

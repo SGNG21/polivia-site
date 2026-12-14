@@ -3,10 +3,10 @@ import { Link, useLocation } from 'wouter';
 import { brand } from '../content/site';
 
 const links = [
-  { href: '/#systeme', label: 'Le système' },
-  { href: '/#offres', label: 'Offres' },
-  { href: '/#realisations', label: 'Réalisations' },
-  { href: '/#suivi', label: 'Suivi' },
+  { href: '/realisations', label: 'Réalisations' },
+  { href: '/tarifs', label: 'Tarifs' },
+  { href: '/ia', label: 'IA' },
+  { href: '/#systeme', label: 'Méthode' },
   { href: '/a-propos', label: 'À propos' },
 ];
 

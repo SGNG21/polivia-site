@@ -24,7 +24,7 @@ export default function Home() {
     <>
       <Seo
         title="POLIVIA — Création de site internet dans l’Yonne et sur la Côte d’Azur"
-        description="Agence web et acquisition client pour artisans, commerçants et TPE/PME. Sites professionnels dès 1 490 €, référencement local, suivi mensuel, audit IA à 390 €. Yonne (89) et Alpes-Maritimes (06)."
+        description="Agence web et acquisition client pour artisans, commerçants et TPE/PME. Sites sur mesure dès 1 000 €, payés une fois et à vous. Référencement local, IA en entreprise, audit IA à 390 €. Yonne (89) et Alpes-Maritimes (06)."
         path="/"
       />
       <OrgSchema />

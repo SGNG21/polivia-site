@@ -1,5 +1,5 @@
 import { Link } from 'wouter';
-import { offers, maintenance, audit } from '../content/site';
+import { offers, maintenance, audit, brand, interventionPrice } from '../content/site';
 
 const euros = new Intl.NumberFormat('fr-FR', {
   style: 'currency',
@@ -17,11 +17,11 @@ export default function Offers() {
       <div className="wrap">
         <div className="section-head wide" data-reveal>
           <h2 id="offers-h" className="t-h2">
-            Trois façons d’avoir votre site. Les prix sont écrits.
+            Achetez votre site une fois, il est à vous. Les prix sont écrits.
           </h2>
           <p className="lede">
-            Un devis précis demande un échange, mais vous avez droit à un repère avant de
-            décrocher le téléphone.
+            Pas de loyer imposé : vous payez votre site, vous en devenez propriétaire. Si vous
+            préférez ne rien avancer, l’abonnement existe aussi.
           </p>
         </div>
 
@@ -43,8 +43,10 @@ export default function Offers() {
               <p className="offer-price data">
                 {o.price.from && <span className="offer-from">dès&nbsp;</span>}
                 {euros.format(o.price.amount)}
+                {o.price.suffix && <span className="offer-then">{o.price.suffix}</span>}
                 {o.price.then && <span className="offer-then"> puis {o.price.then}</span>}
               </p>
+              <p className="offer-own small">{o.ownership}</p>
               {o.commitment && <p className="offer-commit small">{o.commitment}</p>}
 
               <p className="body-muted">{o.body}</p>
@@ -70,10 +72,20 @@ export default function Offers() {
           <div className="aside-block" data-reveal>
             <h3 className="t-h3">Une fois le site en ligne</h3>
             <p className="body-muted small">
-              L’entretien est optionnel. Vous pouvez aussi reprendre la main vous-même : le
-              site vous appartient.
+              Rien d’obligatoire : le site vous appartient. Besoin d’une modification ? On
+              intervient à la demande, ou vous choisissez un suivi mensuel.
             </p>
             <ul className="price-rows">
+              <li>
+                <span className="pr-name">
+                  Intervention à la demande
+                  <span className="pr-body small">Une page, un tarif, une photo à changer.</span>
+                </span>
+                <span className="pr-price data">
+                  {euros.format(interventionPrice)}
+                  <span className="pr-per">/intervention</span>
+                </span>
+              </li>
               {maintenance.map((m) => (
                 <li key={m.slug}>
                   <span className="pr-name">
@@ -99,11 +111,19 @@ export default function Offers() {
                 <li key={inc}>{inc}</li>
               ))}
             </ul>
-            <Link href="/contact" className="btn btn-primary btn-block">
+            <Link href="/contact?intent=audit" className="btn btn-primary btn-block">
               Réserver un audit
+            </Link>
+            <Link href="/ia" className="btn btn-quiet btn-block">
+              Ce que l’IA peut faire chez vous
             </Link>
           </div>
         </div>
+
+        <p className="offer-foot small" data-reveal>
+          Prix nets, {brand.vatNote}. Paiement 50 % à la signature, 50 % à la livraison.{' '}
+          <Link href="/tarifs">Tous les tarifs en détail</Link>
+        </p>
       </div>
     </section>
   );
